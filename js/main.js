@@ -193,4 +193,23 @@
       reveals.forEach(function (el) { io.observe(el); });
     }
   }
+  /* ---------- Rendering lightbox (about.html) ---------- */
+  var lb = qs('#lightbox');
+  if (lb && typeof lb.showModal === 'function') {
+    var lbImg = qs('.lightbox__img', lb);
+    var lbClose = qs('.lightbox__close', lb);
+    var lbOpener = null;
+    qsa('[data-lightbox]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (!lbImg) return;
+        lbOpener = btn;
+        lbImg.src = btn.getAttribute('data-lightbox');
+        lbImg.alt = btn.getAttribute('data-lightbox-alt') || '';
+        lb.showModal();
+      });
+    });
+    if (lbClose) lbClose.addEventListener('click', function () { lb.close(); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+    lb.addEventListener('close', function () { if (lbOpener) lbOpener.focus(); });
+  }
 })();

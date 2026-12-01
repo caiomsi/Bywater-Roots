@@ -28,12 +28,15 @@ Modifiers: `photo--wide` (16:9), `photo--square`, `photo--tall` (4:5), `photo--a
 
 Every photo placeholder on the site:
 
-| Page | Filename | What to shoot |
+Renderings are AI concept images made with Higgsfield by editing real photos of Bywater Park (originals in `images/renderings/source/`). Each one carries a visible "Concept rendering" tag (`.render-tag`).
+
+| Page | Placeholder filename | Status |
 |---|---|---|
-| index.html | `images/home-hero-raised-beds.jpg` | Raised garden beds in golden-hour light (portrait, ~4:5) |
-| index.html | `images/home-intro-neighbors.jpg` | Neighbors planting side by side (square) |
-| about.html | `images/about-park-edge.jpg` | The grassy edge of Bywater Park near the playground and pavilion, where the garden would go (16:9) |
-| get-involved.html | `images/get-involved-raised-beds.jpg` | A gardener tending a raised bed with young seedlings (portrait, 4:5) |
-| get-involved.html | `images/get-involved-build-day.jpg` | Volunteers filling a raised bed with soil on a build day (portrait, 4:5) |
-| donate.html | `images/donate-kids-plot.jpg` | Kids watering plants in the learning plot (portrait, 4:5) |
-| contact.html | `images/contact-map.jpg` | Map of Bywater Park (3149 E Banbury Rd) with the garden spot marked (16:9) |
+| index.html (hero) | `images/home-hero-raised-beds.jpg` | Done: `images/renderings/rendering-raised-beds-lawn.jpg` |
+| index.html (intro) | `images/home-intro-neighbors.jpg` | Done: `images/renderings/rendering-pollinator-strip.jpg` |
+| about.html | `images/about-park-edge.jpg` | Done: real photo `images/renderings/source/before-lawn.jpg` (captioned as today) |
+| about.html | (new) "From today to tomorrow" before/after grid | Done: all 6 renderings + their `source/before-*.jpg` photos, with lightbox |
+| get-involved.html | `images/get-involved-raised-beds.jpg` | Done: `images/renderings/rendering-accessible-beds.jpg` |
+| get-involved.html | `images/get-involved-build-day.jpg` | Done: `images/renderings/rendering-garden-overview.jpg` |
+| donate.html | `images/donate-kids-plot.jpg` | Done: `images/renderings/rendering-kids-plot.jpg` |
+| contact.html | `images/contact-map.jpg` | Still a placeholder: map of Bywater Park (3149 E Banbury Rd) with the garden spot marked (16:9) |

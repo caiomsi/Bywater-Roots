@@ -16,6 +16,7 @@ pine #2F4A3A, pine-deep #233A2D, sage #8FA98B, sage-soft #DCE5D7, clay #C46A4A (
 - Donate tiers: `[data-tier="25"]` buttons sync to `[data-tier-amount]` input and `input[data-tier-radio]` radios.
 - Events filter: chips `[data-filter]`, groups/cards `[data-season]`, status `[data-filter-status]`.
 - Photo placeholders: `.photo-ph` with `data-photo`; swap per README. Log each new placeholder in README table.
+- Renderings: `images/renderings/` holds AI concept images (Higgsfield, edited from real park photos in `source/`). Every rendering must show a visible "Concept rendering" label (`.render-tag` inside `figure.render`); real photos of the park ("Today") are never labelled that way. Before/after grid + lightbox live on about.html (`.ba-grid`, `#lightbox`, RENDERINGS block at the end of style.css).
 - Required footer disclaimer on every page: "Student concept project — not affiliated with Cottonwood Heights City or CHPRSA."
 - Every page: robots noindex, one h1, no JSON-LD, no real names/businesses, no card inputs.
 
