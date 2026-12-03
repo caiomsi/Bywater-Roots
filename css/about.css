@@ -53,3 +53,8 @@
 .m-label--light { fill: var(--muted); }
 
 .values-grid .card__title { margin-top: .75rem; }
+
+/* Bed plan (replaced the drawn site plan) */
+.bedplan { max-width: 62rem; margin-inline: auto; }
+.bedplan img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(47,74,58,.10); background: #fff; }
+.bedplan figcaption { margin-top: .75rem; text-align: center; color: var(--muted); font-size: .9rem; }
