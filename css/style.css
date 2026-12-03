@@ -995,3 +995,9 @@ form { display: grid; gap: 1.35rem; }
   border: 2px solid #fff; background: var(--pine-deep); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer;
 }
 .lightbox__close:focus-visible { outline: 3px solid var(--sunflower); outline-offset: 2px; }
+
+/* Contact map (Google Maps satellite crop) */
+.map-figure { margin: 1.25rem 0 0; }
+.map-figure > a { display: block; border-radius: var(--radius); overflow: hidden; }
+.map-figure .photo { display: block; width: 100%; height: auto; }
+.map-figure figcaption { margin-top: .5rem; font-size: .8rem; color: var(--muted); }

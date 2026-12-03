@@ -39,4 +39,4 @@ Renderings are AI concept images made with Higgsfield by editing real photos of 
 | get-involved.html | `images/get-involved-raised-beds.jpg` | Done: `images/renderings/rendering-accessible-beds.jpg` |
 | get-involved.html | `images/get-involved-build-day.jpg` | Done: `images/renderings/rendering-garden-overview.jpg` |
 | donate.html | `images/donate-kids-plot.jpg` | Done: `images/renderings/rendering-kids-plot.jpg` |
-| contact.html | `images/contact-map.jpg` | Still a placeholder: map of Bywater Park (3149 E Banbury Rd) with the garden spot marked (16:9) |
+| contact.html | `images/contact-map.jpg` | Done: Google Maps satellite view of Bywater Park (attribution in the caption; links to Google Maps) |
